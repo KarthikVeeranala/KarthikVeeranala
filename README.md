@@ -9,6 +9,9 @@
     <a href="https://karthikveeranala.github.io/portfolio/">
       <img alt="Interactive Portfolio" src="https://img.shields.io/badge/Portfolio-Live_Site-0066A1?style=flat&labelColor=1f1f1f&color=56f7d2&logo=googlechrome&logoColor=white">
     </a>
+    <a href="https://karthikkkkv.itch.io/">
+      <img alt="itch.io Games" src="https://img.shields.io/badge/itch.io-Play_Games-FA5C5C?style=flat&labelColor=1f1f1f&color=FA5C5C&logo=itch.io&logoColor=white">
+    </a>
     <a href="https://www.youtube.com/watch?v=jUpSlmX3T9U">
       <img alt="Demo Reel" src="https://img.shields.io/badge/Demo_Reel-Watch_Now-red?style=flat&labelColor=1f1f1f&color=ff4757&logo=youtube&logoColor=white">
     </a>
@@ -36,6 +39,7 @@ Over the past three years, I have spearheaded teams in 24–48 hour competitive 
 
 As **President of the Elysium Gaming Club** at IARE, I organize campus gaming culture and collegiate esports tournaments.
 
+> 🎖️ **Special Mention** at Respawn Game Jam Hyderabad 2026 with *Small Beginnings* (Systemic UE 5.7 C++ 2.5D Puzzle Platformer).<br>
 > 🏆 **1st Place Overall Winner** at CodeDay 2.0 with *The Interlude* (6-DOF Zero-G Space Dogfight in UE4).<br>
 > 🥈 **2nd Place Overall Winner** at HackRush with *ByteOasis: Code to Escape* (Terminal Simulation & Environmental Puzzles).<br>
 > 🥉 **Top 3 Overall Winner** at MLH FrostHacks with *Geek'O'Wars* (Third-Person Cyber Malware Survival).<br>
@@ -71,6 +75,26 @@ As **President of the Elysium Gaming Club** at IARE, I organize campus gaming cu
 ## <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXIxb2RxN2k3bHVwaDcwMXh1bHh0MGl1a2RibnFuamg3MTk2OGozNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P8ef3Dkynk0xLx1h1T/giphy.gif" width="40"> Featured Game Development Projects
 
 <table style="width:100%">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://karthikkkkv.itch.io/small-beginnings">
+        <img src="https://raw.githubusercontent.com/KarthikVeeranala/portfolio/main/client/public/portfolio_media/screenshots/small_beginnings/03_chamber00_blue_laser_1080p.png" width="100%" alt="Small Beginnings" style="border-radius: 4px;" />
+      </a>
+      <br>
+      <strong><a href="https://karthikkkkv.itch.io/small-beginnings">Small Beginnings (UE 5.7 / C++)</a></strong>
+      <br>
+      <sub>🎖️ <b>Special Mention — Game Jam Hyderabad 2026</b> • Linked-group propagation, persistent run state, Python Editor Level Builder.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://karthikkkkv.itch.io/the-unseen">
+        <img src="https://raw.githubusercontent.com/KarthikVeeranala/portfolio/main/client/public/portfolio_media/screenshots/the_unseen/01_unseen_title_1080p.png" width="100%" alt="The Unseen: First Contact" style="border-radius: 4px;" />
+      </a>
+      <br>
+      <strong><a href="https://karthikkkkv.itch.io/the-unseen">The Unseen: First Contact (Three.js / TS)</a></strong>
+      <br>
+      <sub><b>OUT OF BOUNDS Hackathon</b> • Dual asymmetric horror perspectives ([TAB]), 87.3 MHz analog radio, Domino Protocol AI cascade.</sub>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://karthikveeranala.github.io/portfolio/portfolio/the-interlude/">
@@ -137,8 +161,9 @@ As **President of the Elysium Gaming Club** at IARE, I organize campus gaming cu
 
 ## <div align="left"><img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Z2dienRoaGZtZnZjc2l5d3ZkbzM1NDF4OHZlYzc4MTMzdmtwbHR3NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mlBDoVLOGidEc/giphy.gif" width="50">In-Browser Playable Prototypes (Direct Launch)</div>
 
-Launch any of the 8 production Phaser 3 / Matter.js prototypes directly in your browser:
+Launch **The Unseen** or any of the 8 production Phaser 3 / Matter.js prototypes directly in your browser:
 
+- [The Unseen: First Contact (itch.io)](https://karthikkkkv.itch.io/the-unseen) — Three.js dual-perspective PS1 psychological horror & Domino Protocol.
 - [City of Aethel (IGDC Top 45 Finalist)](https://karthikveeranala.github.io/portfolio/arcade/?game=city_of_aethel) — 5-hit melee combo buffering & 180ms dodge i-frames.
 - [Total Crush: Demolition Ballistics](https://karthikveeranala.github.io/portfolio/arcade/?game=angle_trajectory_shooter) — Matter.js rigid-body destruction & parabolic trajectories.
 - [Cannon Rampart](https://karthikveeranala.github.io/portfolio/arcade/?game=canon_forcareer) — Wave pacing, turret ballistics, and AOE explosion radius.
